@@ -1,0 +1,22 @@
+seed: 42
+raw_csv: "data/raw/sipcop_san_sebastian_2025.csv"
+district_id: "080105"
+start_date: "2025-01-01"
+end_date: "2025-08-29"
+monte_carlo:
+  simulations: 999
+  alpha: 0.05
+clustering:
+  eps_meters: [150, 200, 250, 300]
+  minpts: [10, 20, 30]
+  hdbscan_min_cluster: [10, 20, 30]
+  earth_radius_m: 6371008.8
+sensitivity:
+  jitter_meters: 55
+geographic:
+  quantization_degrees: 0.001
+  polygon_geojson: "data/external/san_sebastian.geojson"
+drive:
+  file_id: "1kti_e4NgJo2iK9Yur6poLHbwKB5IguCy"
+  archive_name: "sipcop_san_sebastian_2025.csv"
+  expected_sha256: "b04ceb90de3cc120f96aed2f95e2c9316b891063481d2d63bce5e9e6a190691a"
